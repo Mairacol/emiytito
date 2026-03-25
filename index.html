@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emi & Tito</title>
+
+  <link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<div class="intro">
+  <div class="intro-content">
+    <span class="intro-names">Emi & Tito</span>
+  </div>
+</div>
+<body>
+
+<!-- 🎵 MUSICA -->
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+<button id="musicBtn" class="music-btn">♫</button>
+<section class="hero">
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="/images/animacion.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-content">
+    <div class="hero-header-line"></div>
+    <h1 class="names">Emi & Tito</h1>
+    <div class="hero-divider">
+        <span class="divider-line"></span>
+        <span class="divider-symbol">✦</span>
+        <span class="divider-line"></span>
+    </div>
+    <div class="date-premium">
+      <span class="day">20</span>
+      <span class="sep">.</span>
+      <span class="month">02</span>
+      <span class="sep">.</span>
+      <span class="year">2027</span>
+    </div>
+  </div>
+</section>
+
+<!-- FRASE -->
+<section class="quote">
+  <p>Que todas las noches sean noches de boda,<br>que todas las lunas sean lunas de miel</p>
+  <div class="logo">E&T</div>
+</section>
+<section class="timeline">
+      <div class="container">
+
+  <div class="timeline-inner">
+
+    <h2 class="section-title">El gran día</h2>
+
+    <div class="event">
+      <div class="event-time">18:00 hs</div>
+      <div class="event-content">
+        <h3>Ceremonia</h3>
+        <p>Iglesia La Francia</p>
+        <a href="https://maps.google.com" target="_blank">Ver ubicación</a>
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="event-time">21:00 hs</div>
+      <div class="event-content">
+        <h3>Fiesta</h3>
+        <p>Salón Córdoba</p>
+        <a href="https://maps.google.com" target="_blank">Ver ubicación</a>
+      </div>
+    </div>
+ </div>
+  </div>
+</section>
+<!-- RSVP -->
+<section class="rsvp">
+      <div class="container">
+
+  <div class="rsvp-inner">
+
+    <div class="card">
+      <h3 id="familyName"></h3>
+      <p id="slots"></p>
+    </div>
+
+    <h2 class="title">Confirmá tu asistencia</h2>
+    <p class="limit">Antes del 28 de agosto 2026</p>
+
+    <label>Número de personas</label>
+    <select id="peopleCount"></select>
+
+    <div id="guests"></div>
+
+    <button id="submitBtn">Confirmar</button>
+
+    <div id="thanks" class="thanks hidden">
+      <h2>Gracias 💌</h2>
+      <p>Nos vemos en nuestro gran día</p>
+    </div>
+</div>
+  </div>
+</section>
+<section class="info">
+  <div class="container">
+
+    <h2 class="section-title">Más info</h2>
+
+    <div class="info-grid">
+
+      <div class="info-card">
+        <h4>Dress code</h4>
+        <p>Damas de honor en tonos nude, champagne y rosé</p>
+      </div>
+
+      <div class="info-card">
+        <h4>Importante</h4>
+        <p>Amamos a los niños, pero esta será una celebración solo para adultos</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="playlist">
+  <div class="playlist-inner">
+
+    <h2 class="playlist-title">Nuestra Playlist</h2>
+    <p class="playlist-sub">
+      Sumá canciones que no pueden faltar en la fiesta
+    </p>
+
+    <div class="spotify-embed">
+      <iframe 
+        data-testid="embed-iframe"
+        src="https://open.spotify.com/embed/playlist/1gG091mX2HfMuRyDEIeKtJ?utm_source=generator"
+        width="100%"
+        height="352"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+      </iframe>
+    </div>
+<a href="https://open.spotify.com/playlist/1gG091mX2HfMuRyDEIeKtJ?si=91954d7625144bb8&pt=d06b2eeaafc4f757a30eb1511bdb22d9" target="_blank" class="playlist-btn">
+  Agregar canción
+</a>
+  </div>
+</section>
+   <footer style="margin-top: 50px; padding: 20px; text-align: center; border-top: 1px solid #f2f2f2;">
+    <p style="font-family: 'Georgia', serif; font-size: 11px; letter-spacing: 1px; color: #999;">
+        Una experiencia creada por 
+        <a href="https://atelierinvitaciones.com/" target="_blank" style="color: #666; text-decoration: none; font-weight: bold; border-bottom: 1px solid #ccc;">
+            Atelier Invitaciones
+        </a>
+    </p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
