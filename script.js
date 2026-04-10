@@ -84,3 +84,19 @@ document.getElementById('submitBtn').addEventListener('click', async () => {
   document.getElementById('thanks').classList.remove('hidden');
   peopleSelect.dispatchEvent(new Event('change'));
 });
+/* --- INTERSECTION OBSERVER DE ALTA PRECISIÓN --- */
+const revealOptions = {
+  threshold: 0.05, // Empieza apenas asome un 5%
+  rootMargin: "0px 0px -100px 0px" // Margen inferior para anticipar el scroll
+};
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('active');
+    }
+    // Opcional: quitar el 'else' si quieres que la animación solo ocurra una vez
+  });
+}, revealOptions);
+
+document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
